@@ -16,7 +16,7 @@ And avoid:
 
 Again, the point of the discussion board would be to help get people started with programming, to relieve them from panicking, and to build general knowledge on programming, so that they can focus on the real,biology-related aspect of the problem.  After passing this stage, you would probably be capable of feeding yourself with knowledge from stack-overflow. But this transition can be hard, and we hope this can be improved.
 
-Happy coding!
+Happy coding!<br/>
 Feng Geng​
 
 - (1) DicussionBoard: https://github.com/compbio-2017/Discussion/issues
