@@ -19,5 +19,5 @@ Again, the point of the discussion board would be to help get people started wit
 Happy coding!
 Feng Geng​
 
-(1) DicussionBoard: https://github.com/compbio-2017/Discussion/issues
-(2) How to write Markdown: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+- (1) DicussionBoard: https://github.com/compbio-2017/Discussion/issues
+- (2) How to write Markdown: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
